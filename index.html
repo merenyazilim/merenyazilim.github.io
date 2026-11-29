@@ -309,7 +309,7 @@ const ic = {
 const svc = [
   ['phone','Android (APK) uygulamaları','Sahadaki ekibiniz için telefon ve tablette çalışan, internet olmadığında da veri tutan uygulamalar.',['Giriş ve yetki seviyeleri','Bildirimler ve anlık senkron','Google Play yayını']],
   ['pc','PC programları','Ofiste her gün kullanılan Windows programları: hızlı, sade ve Türkçe.',['Excel ve PDF çıktı','Yazdırılabilir formlar','Yedekleme']],
-  ['erp','ERP ve muhasebe bağlantısı','Stok, satın alma, satış ve üretimi tek yerde toplayan, mevcut muhasebe programınızla uyumlu çalışan çözümler.',['Logo ile uyumlu veri aktarımı','Satın alma onay akışı','Cari ve stok kartları']],
+  ['erp','ERP ve stok yönetimi','Stok, satın alma, satış ve üretimi tek yerde toplayan, işletmenize göre kurulan çözümler.',['Stok giriş-çıkış takibi','Satın alma onay akışı','Cari ve stok kartları']],
   ['order','Uzaktan sipariş ve teklif','Bayileriniz ve saha satış ekibiniz sipariş ve teklifi telefondan girsin, merkez anında görsün.',['Fiyat listeleri','PDF teklif çıktısı','Sipariş durumu takibi']],
   ['line','Üretim hattı takibi','Hangi makinede ne üretildi, stoktan ne düştü, hat ne kadar verimli: hepsi canlı.',['Operatör giriş ekranları','Stok otomatik düşümü','Yönetici raporları']],
   ['clock','Mesai, puantaj ve raporlama','Personel mesaisi, departman bazlı puantaj ve aylık, yıllık yönetim raporları.',['Personel kartları','Fazla mesai hesabı','Bölüm bazlı rapor']]
@@ -334,7 +334,7 @@ document.getElementById('orders').innerHTML = orders.map(([n,s,c],i)=>{const y=2
   return `<text x="568" y="${y}" fill="#14161a">${n}</text><circle cx="572" cy="${y+14}" r="4" fill="${c}"/><text x="582" y="${y+18}" fill="#5b6468" font-size="11">${s}</text>`}).join('');
 
 /* form */
-const types=['Android uygulaması','PC programı','ERP / stok / muhasebe','Uzaktan sipariş ve teklif','Üretim hattı takibi','Mesai ve puantaj','Henüz emin değilim'];
+const types=['Android uygulaması','PC programı','ERP / stok yönetimi','Uzaktan sipariş ve teklif','Üretim hattı takibi','Mesai ve puantaj','Henüz emin değilim'];
 const tur=document.getElementById('tur');
 tur.innerHTML=types.map(t=>`<option>${t}</option>`).join('');
 const $=id=>document.getElementById(id);
